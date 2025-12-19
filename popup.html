@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Agent 页面代理</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Page Agent 页面代理</h1>
+    <div class="content">
+      <div class="config-section">
+        <div class="toggle-section">
+          <label>
+            <input type="checkbox" id="autoInject">
+            <span>页面加载时自动注入</span>
+          </label>
+        </div>
+
+        <label>模型名称：</label>
+        <input type="text" id="modelName" placeholder="PAGE-AGENT-FREE-TESTING-RANDOM">
+
+        <label>基础 URL：</label>
+        <input type="text" id="baseURL" placeholder="https://...">
+
+        <label>API 密钥：</label>
+        <input type="text" id="apiKey" placeholder="PAGE-AGENT-FREE-TESTING-RANDOM">
+
+        <button id="saveBtn">保存配置</button>
+        <button id="useDefaultBtn">使用演示配置</button>
+      </div>
+
+      <button id="actionBtn">使用自定义配置注入</button>
+      <button id="defaultInjectBtn">使用默认配置注入</button>
+      <div id="status"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

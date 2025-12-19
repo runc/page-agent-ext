@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Page Agent 页面代理扩展",
+  "version": "1.0.0",
+  "description": "一个轻量级的浏览器扩展，用于在网页中注入 Page Agent",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Page Agent 页面代理"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["page-agent.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
